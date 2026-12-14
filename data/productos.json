@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "nombre": "Kit navideño",
+    "categoria": "Decoración",
+    "material": "PLA",
+    "imagenes": ["img/colganteNavideno.jpeg"],
+    "descripcion": "Adorno navideño.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 2,
+    "nombre": "Figura de mascota personalizable",
+    "categoria": "Decoración",
+    "material": "PLA",
+    "imagenes": ["img/estatuillaPersonalizada.jpg"],
+    "descripcion": "Estatuilla de mascota personalizable.",
+    "dimensiones": "Dimesion personalizable"
+  },
+{
+    "id": 3,
+    "nombre": "Maqueta",
+    "categoria": "Utilidades",
+    "material": "PLA",
+    "imagenes": ["img/maqueta.jpg"],
+    "descripcion": "Maqueta.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 4,
+    "nombre": "Carameleras",
+    "categoria": "Utilidades",
+    "material": "PLA",
+    "imagenes": ["img/carameleras.jpg"],
+    "descripcion": "Carameleras.",
+    "dimensiones": "Dimesion personalizable"
+  },
+    {
+    "id": 5,
+    "nombre": "Bandeja portacables",
+    "categoria": "Escritorio",
+    "material": "PETG",
+    "imagenes": ["img/bandejaPortaCables.jpg"],
+    "descripcion": "Bandeja portacables.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 6,
+    "nombre": "Organizador",
+    "categoria": "Escritorio",
+    "material": "PLA",
+    "imagenes": ["img/organizadorHerramientas.jpeg"],
+    "descripcion": "Organizador.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 7,
+    "nombre": "Organizador de herramientas de costureria",
+    "categoria": "Utilidades",
+    "material": "PLA",
+    "imagenes": ["img/organizadorHerramientasCostureria.jpeg"],
+    "descripcion": "Organizador de herramientas de costureria.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 8,
+    "nombre": "Pesebre",
+    "categoria": "Decoración",
+    "material": "PLA",
+    "imagenes": ["img/pesebre.jpeg"],
+    "descripcion": "Pesebre.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 9,
+    "nombre": "Colgantes navideños",
+    "categoria": "Decoración",
+    "material": "PLA",
+    "imagenes": ["img/colganteNavideno.jpeg"],
+    "descripcion": "Colgantes navideños.",
+    "dimensiones": "Dimesion personalizable"
+  }
+]
