@@ -1,11 +1,11 @@
 [
   {
     "id": 1,
-    "nombre": "Kit navideño",
-    "categoria": "Decoración",
+    "nombre": "Soporte para auriculares",
+    "categoria": "Escritorio",
     "material": "PLA",
-    "imagenes": ["img/colganteNavideno.jpeg"],
-    "descripcion": "Adorno navideño.",
+    "imagenes": ["img/soporteAuriculares.jpeg"],
+    "descripcion": "Soporte para auriculares regularizable.",
     "dimensiones": "Dimesion personalizable"
   },
 
@@ -79,15 +79,6 @@
     "material": "PLA",
     "imagenes": ["img/pesebre.jpeg"],
     "descripcion": "Pesebre.",
-    "dimensiones": "Dimesion personalizable"
-  },
-  {
-    "id": 10,
-    "nombre": "Colgantes navideños",
-    "categoria": "Decoración",
-    "material": "PLA",
-    "imagenes": ["img/colganteNavideno.jpeg"],
-    "descripcion": "Colgantes navideños.",
     "dimensiones": "Dimesion personalizable"
   }
 ]
