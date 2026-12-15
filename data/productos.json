@@ -8,8 +8,18 @@
     "descripcion": "Adorno navideño.",
     "dimensiones": "Dimesion personalizable"
   },
+
   {
     "id": 2,
+    "nombre": "Kit navideño",
+    "categoria": "Decoración",
+    "material": "PLA",
+    "imagenes": ["img/colganteNavideno.jpeg"],
+    "descripcion": "Adorno navideño.",
+    "dimensiones": "Dimesion personalizable"
+  },
+  {
+    "id": 3,
     "nombre": "Figura de mascota personalizable",
     "categoria": "Decoración",
     "material": "PLA",
@@ -18,7 +28,7 @@
     "dimensiones": "Dimesion personalizable"
   },
 {
-    "id": 3,
+    "id": 4,
     "nombre": "Maqueta",
     "categoria": "Utilidades",
     "material": "PLA",
@@ -27,7 +37,7 @@
     "dimensiones": "Dimesion personalizable"
   },
   {
-    "id": 4,
+    "id": 5,
     "nombre": "Carameleras",
     "categoria": "Utilidades",
     "material": "PLA",
@@ -36,7 +46,7 @@
     "dimensiones": "Dimesion personalizable"
   },
     {
-    "id": 5,
+    "id": 6,
     "nombre": "Bandeja portacables",
     "categoria": "Escritorio",
     "material": "PETG",
@@ -45,7 +55,7 @@
     "dimensiones": "Dimesion personalizable"
   },
   {
-    "id": 6,
+    "id": 7,
     "nombre": "Organizador",
     "categoria": "Escritorio",
     "material": "PLA",
@@ -54,7 +64,7 @@
     "dimensiones": "Dimesion personalizable"
   },
   {
-    "id": 7,
+    "id": 8,
     "nombre": "Organizador de herramientas de costureria",
     "categoria": "Utilidades",
     "material": "PLA",
@@ -63,7 +73,7 @@
     "dimensiones": "Dimesion personalizable"
   },
   {
-    "id": 8,
+    "id": 9,
     "nombre": "Pesebre",
     "categoria": "Decoración",
     "material": "PLA",
@@ -72,7 +82,7 @@
     "dimensiones": "Dimesion personalizable"
   },
   {
-    "id": 9,
+    "id": 10,
     "nombre": "Colgantes navideños",
     "categoria": "Decoración",
     "material": "PLA",
